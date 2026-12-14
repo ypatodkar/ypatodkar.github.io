@@ -32,7 +32,7 @@ export default {
   },
 };
 
-// Only page loads and the resume download — not every CSS/JS/image request.
+// Only page loads and PDF requests — not every CSS/JS/image request.
 function shouldLog(request, url) {
   if (request.method !== 'GET') return false;
   if (url.pathname.toLowerCase().endsWith('.pdf')) return true;
