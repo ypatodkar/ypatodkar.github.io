@@ -77,12 +77,6 @@ a { color: var(--text); text-decoration: none; }
   transition: background 0.15s, color 0.15s;
 }
 .nav-links a:hover { background: var(--accent-s); color: var(--accent); }
-.nav-resume {
-  background: var(--accent) !important;
-  color: #fff !important;
-  font-weight: 600 !important;
-}
-.nav-resume:hover { background: var(--accent-d) !important; color: #fff !important; }
 
 /* ── HERO ─────────────────────────────────────────────────── */
 .hero {
